@@ -17,11 +17,9 @@
     "shortcuts": [
         [
             "beaver-notes.exe",
-            "Beaver Notes",
-            "--user-data-dir=\"$dir\\data\""
+            "Beaver Notes"
         ]
-    ],
-    "persist": "data",
+    ]
     "post_uninstall": [
         "# Inform of leftover directories if any was found",
         "$LeftoverDirs = [string[]](",
