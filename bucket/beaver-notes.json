@@ -19,7 +19,7 @@
             "beaver-notes.exe",
             "Beaver Notes"
         ]
-    ]
+    ],
     "post_uninstall": [
         "# Inform of leftover directories if any was found",
         "$LeftoverDirs = [string[]](",
