@@ -1,6 +1,6 @@
 {
     "##": "Why here? Waiting for PR to be merged to the Scoop official Extras bucket.",
-    "version": "1.0.0.5+7c3e5",
+    "version": "1.1.0.0+cc4c7",
     "description": "Image optimizer for web",
     "homepage": "https://css-ig.net/pinga",
     "license": {
@@ -8,7 +8,7 @@
         "url": "https://css-ig.net/submit/licenses"
     },
     "url": "https://css-ig.net/bin/pinga.zip",
-    "hash": "7c3e554eefb9bd5115412d619599bb8c9fca37cf7ed1f862eaece8a5a167afae",
+    "hash": "cc4c772aa5406b54c340339e34f100615789a587365a1bd42eb938df8c9574e5",
     "innosetup": true,
     "pre_install": [
         "# Rename the installer because it is named the same as the executable inside it",
