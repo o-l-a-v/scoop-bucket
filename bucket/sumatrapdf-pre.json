@@ -1,17 +1,17 @@
 {
     "##": "Why here? Want to have stable and pre-release installed side by side without shortcut and bin conflict.",
-    "version": "3.7.25888",
+    "version": "3.7.25951",
     "description": "PDF and eBook reader (Pre-release).",
     "homepage": "https://www.sumatrapdfreader.org/free-pdf-reader",
     "license": "GPL-3.0-only,BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://www.sumatrapdfreader.org/dl/prerel/25888/SumatraPDF-prerel-64.exe#/SumatraPDF.exe",
-            "hash": "d1d80fa166aa05cd73dd07d5706f958c600003a4824fd07abccb7101b996da62"
+            "url": "https://www.sumatrapdfreader.org/dl/prerel/25951/SumatraPDF-prerel-64.exe#/SumatraPDF.exe",
+            "hash": "ffd320cec3d007be329db963a85b75bd1e361c5c5ac48d531d11094086f7d5b3"
         },
         "arm64": {
-            "url": "https://www.sumatrapdfreader.org/dl/prerel/25888/SumatraPDF-prerel-arm64.exe#/SumatraPDF.exe",
-            "hash": "f486c96c0255869eb4c33a5cfcd208701a13938804624c9a721b37502ffadb06"
+            "url": "https://www.sumatrapdfreader.org/dl/prerel/25951/SumatraPDF-prerel-arm64.exe#/SumatraPDF.exe",
+            "hash": "c9499b59c25431f0d5f447d99d12e58ba991c2f56be7afcd57b21f7317cdc06a"
         }
     },
     "pre_install": [
