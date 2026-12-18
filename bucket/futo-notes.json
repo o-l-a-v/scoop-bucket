@@ -1,6 +1,6 @@
 {
     "##": "Why here? Testing.",
-    "version": "2.0.7",
+    "version": "2.0.8",
     "description": "Fast, private, local-first notes.",
     "homepage": "https://notes.futo.tech",
     "license": {
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gitlab.futo.org/api/v4/projects/488/packages/generic/futo-notes/v2.0.7/FUTO-Notes-2.0.7-x64-setup.exe#dl.zip",
-            "hash": "27a19cccb6b7ac5a488809d5be8759e433cf6977437c4886c2d41f9354b72676"
+            "url": "https://gitlab.futo.org/api/v4/projects/488/packages/generic/futo-notes/v2.0.8/FUTO-Notes-2.0.8-x64-setup.exe#dl.zip",
+            "hash": "8fa0488c03e8c96941bc97578bc4fd6b98857c8edc62d7174a17f6017bd56193"
         }
     },
     "post_install": [
