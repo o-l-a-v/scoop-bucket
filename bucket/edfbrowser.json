@@ -3,14 +3,14 @@
         "Why here? No existing request for it.",
         "Homebrew has it though: <https://formulae.brew.sh/cask/edfbrowser#default>."
     ],
-    "version": "2.16",
+    "version": "2.17",
     "description": "A free, open-source, multiplatform, universal viewer, annotator and toolbox intended for, but not limited to, time-series storage files like EEG, EMG, ECG, BioImpedance, etc.",
     "homepage": "https://www.teuniz.net/edfbrowser/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://www.teuniz.net/edfbrowser/setup_edfbrowser_216_x86_64-w64.zip",
-            "hash": "fe47c9799620ac514a280a6c9f4d0bf3858f5d575a4eb6a9326a09ace82a1a3a"
+            "url": "https://www.teuniz.net/edfbrowser/setup_edfbrowser_217_x86_64-w64.zip",
+            "hash": "a891f050c98b159f6c64894e04291e161f371bc675042efa572b6a9b727af3f7"
         }
     },
     "pre_install": [
